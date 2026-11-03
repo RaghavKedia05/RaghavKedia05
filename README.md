@@ -1,88 +1,47 @@
-<div align="center">
+# Raghav Kedia
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,60:0d1b4b,100:164e63&amp;height=200&amp;section=header&amp;text=Raghav%20Kedia&amp;fontSize=54&amp;fontColor=67e8f9&amp;fontAlignY=38&amp;desc=Data%20Analytics%20%7C%20Applied%20AI%20%7C%20Software&amp;descSize=16&amp;descAlignY=60&amp;animation=fadeIn" alt="Raghav Kedia — Data Analytics, Applied AI and Software" width="100%" />
+**Data Science student building backend systems and data pipelines.**
+B.Tech @ MIT Manipal (2027) · 2 internships (software dev + data analytics) · PRO Head of a 200+ member tech club
 
-### From a good question to something useful.
+🎯 **Looking for:** internship and entry-level roles in software, backend and data engineering.
 
-Python · SQL · Power BI · Practical machine learning
+---
 
-· [LinkedIn](https://linkedin.com/in/raghav-kedia-) 
+## 🚀 Currently Building
 
-</div>
+**[Apex Auto](https://github.com/RaghavKedia05/Car-Dealership)**: a full-stack car dealership app with JWT authentication and a PostgreSQL backend.
+*Stack: React, Node/Express, PostgreSQL, JWT, Zod*
 
-## About
+---
 
-I'm a Data Science & Engineering undergraduate at **MIT Manipal, graduating in 2027**. I enjoy following a problem from messy data through analysis to a dashboard or application someone can use.
+## 📌 Featured Work
 
-My work spans analytics, automation, machine learning, and web applications. Internship work in manufacturing analytics and HR software has shaped my interest in clear metrics, dependable workflows, and useful interfaces.
+| Project | What it does | Stack |
+|---|---|---|
+| **Perm Portal** | Campus permission platform with real-time verification and role-based access across 6 roles, deployed on AWS with CI/CD | Django REST, Next.js, PostgreSQL, AWS, Docker |
+| **Fest Food Coupon System** | Digital wallet with double-spend protection and 30-second signed QR payments | Django REST, Next.js, JWT, HMAC-SHA256 |
+| **Distributed Loan Risk Pipeline** | Containerized 9-service pipeline from ingestion to a prediction API | Spark, HDFS, FastAPI, Docker |
+| **Financial News Signal Pipeline** | FinBERT + LSTM model reaching 72% directional accuracy vs a 50% baseline | Python, TensorFlow, FinBERT |
 
-```python
-focus = {
-    "analyze": "Ask clear questions. Check the data. Test assumptions.",
-    "build": "Connect analysis to useful dashboards and applications.",
-    "improve": "Make the result explainable and easy to maintain.",
-}
-```
+---
 
-<p align="center">
-  <img src="https://media.giphy.com/media/LaVp0AyqR5bGsC5Cbm/giphy.gif" alt="Developer working at a computer" width="240" />
-</p>
+## 💼 Experience
 
-## Selected projects
+- **Software Development Intern, Global InfoCloud** (May–Jul 2026): built backend modules of a multi-tenant SaaS HRMS with tenant-scoped access control
+- **Data Analytics Intern, Avaada Electro** (Dec 2025–Jan 2026): consolidated 50,000+ production records and built 7 Power BI dashboards, cutting reporting time from hours to minutes
 
-### [Global Electronics Retail Analytics](https://github.com/RaghavKedia05/Global-Electronics-Retail-Sales-Analysis-and-Business-Intelligence-Dashboard)
+---
 
-Explore retail performance through sales trends, customer segmentation, and store profitability. Includes Python notebooks, SQL queries, DAX measures, and Power BI dashboard build instructions.
+## 🛠️ Tech Stack
 
-**Python · SQL · Pandas · Power BI · DAX**
+- **Languages:** Python, SQL, Java, C++, PHP, JavaScript, TypeScript
+- **Backend & Web:** Node/Express, Django REST, FastAPI, CodeIgniter 4, React, Next.js
+- **Data:** Spark, HDFS, Pandas, NumPy, TensorFlow, Power BI
+- **Databases:** PostgreSQL, MySQL, SQL Server
+- **Cloud & DevOps:** AWS, Docker, GitHub Actions, Git, Linux
 
-### [AI Stock Recommendation Agent](https://github.com/RaghavKedia05/AI-Stock-Recommendation-Agent)
+---
 
-A financial research application that compares classifiers on historical market data and presents Buy, Hold, or Sell estimates. Uses chronological evaluation and a React dashboard; built for education and research, with no trade execution.
+## 📫 Contact
 
-**Python · Scikit-learn · FastAPI · React · TypeScript · yFinance**
-
-### [Recap — Local YouTube Summarizer](https://github.com/RaghavKedia05/yt-summarizer-ai)
-
-Turn captioned YouTube videos into an overview and structured key points. Uses local extractive sentence ranking without an external AI API or model download.
-
-**Python · Flask · HTML · JavaScript**
-
-## Toolkit
-
-| Area | Technologies |
-| :--- | :--- |
-| Analysis & BI | Python, SQL, Pandas, NumPy, Excel, Power Query, Power BI, DAX |
-| Machine learning | Scikit-learn, predictive modeling, model evaluation |
-| Applications | FastAPI, React, PHP, CodeIgniter, HTML, CSS, Tailwind CSS |
-| Languages & tools | Java, JavaScript, C, C++, MySQL, Git, GitHub, PHPUnit, Composer |
-
-## From practice
-
-**Manufacturing analytics · Avaada Electro**  
-Cleaned production and rejection reports and built seven Power BI dashboards, helping bring a reporting process from roughly one to two hours down to minutes.
-
-**HR software · Global InfoCloud**  
-Contributed to a multi-tenant HRMS using PHP, CodeIgniter, and MySQL, including recruitment workflows, role-based access, and tenant-scoped data access.
-
-## GitHub activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RaghavKedia05&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=00d4ff&amp;icon_color=00d4ff" alt="Public GitHub contribution statistics" width="480" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RaghavKedia05&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=00d4ff" alt="Language distribution across public repositories" width="400" />
-</p>
-
-<p align="center">
-  <sub>Repository language distribution reflects code composition, rather than proficiency.</sub>
-</p>
-
-## Connect
-
-Interested in discussing analytics, applied AI, and software projects.
-
-**[LinkedIn](https://linkedin.com/in/raghav-kedia-) **
-
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,60:0d1b4b,100:164e63&amp;height=100&amp;section=footer" alt="Navy and cyan wave footer" width="100%" />
+📧 raghavkedia2205@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE)
