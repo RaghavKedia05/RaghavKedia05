@@ -1,47 +1,69 @@
-# Raghav Kedia
+# Hi, I'm Raghav Kedia 👋
 
-**Data Science student building backend systems and data pipelines.**
-B.Tech @ MIT Manipal (2027) · 2 internships (software dev + data analytics) · PRO Head of a 200+ member tech club
+### Backend & data engineer: I build systems that stay correct under real traffic.
 
-🎯 **Looking for:** internship and entry-level roles in software, backend and data engineering.
+B.Tech in Data Science & Engineering @ **MIT Manipal** (2027) · **2 internships** (software development + data analytics) · PRO Head of a **200+ member** AI/DS club
 
----
+🎯 **Open to:** Software Engineering, Backend and Data Engineering internships and entry-level roles
 
-## 🚀 Currently Building
-
-**[Apex Auto](https://github.com/RaghavKedia05/Car-Dealership)**: a full-stack car dealership app with JWT authentication and a PostgreSQL backend.
-*Stack: React, Node/Express, PostgreSQL, JWT, Zod*
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-raghav--kedia-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/raghav-kedia-)
+[![Email](https://img.shields.io/badge/Email-raghavkedia2205%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:raghavkedia2205@gmail.com)
 
 ---
 
-## 📌 Featured Work
+## ⚡ At a glance
 
-| Project | What it does | Stack |
-|---|---|---|
-| **Perm Portal** | Campus permission platform with real-time verification and role-based access across 6 roles, deployed on AWS with CI/CD | Django REST, Next.js, PostgreSQL, AWS, Docker |
-| **Fest Food Coupon System** | Digital wallet with double-spend protection and 30-second signed QR payments | Django REST, Next.js, JWT, HMAC-SHA256 |
-| **Distributed Loan Risk Pipeline** | Containerized 9-service pipeline from ingestion to a prediction API | Spark, HDFS, FastAPI, Docker |
-| **Financial News Signal Pipeline** | FinBERT + LSTM model reaching 72% directional accuracy vs a 50% baseline | Python, TensorFlow, FinBERT |
+- 💳 Built a payment wallet used by **1,000+ students**, handling **500+ payments/hour** at peak with **zero double-spending**
+- ⏱️ Automated daily reporting at Avaada, **saving 3–6 person-hours every day**
+- 🏢 Built a **multi-tenant SaaS HRMS** with a **separate database per company** during my SDE internship
+- 🚀 Made a Flask app **63% faster** (1.6s → 0.6s) with connection pooling and N+1 query fixes
+- ✅ I test what I ship: **109 tests** on ShareCircle, **39 tests at 84.8% coverage** with CI/CD on Apex Auto
+
+**What I'm good at:** concurrency-safe backends (transactions, locking) · role-based access control · REST APIs · data pipelines and dashboards
+
+---
+
+## 📌 Featured projects
+
+| Project | What it does | Highlights | Stack |
+|---|---|---|---|
+| **[ShareCircle](https://github.com/RaghavKedia05/Communtiy-Resourse-Sharing)** | Community lending platform: borrow, lend, hand over and return items | Table-driven state machine, optimistic locking against double bookings, one-time handover codes, 109 tests | Flask, PostgreSQL, Pytest, Render |
+| **[Apex Auto](https://github.com/RaghavKedia05/Car-Dealership)** | Car dealership app with showroom, reservations and admin dashboard | Plain-English car finder, atomic stock updates against overselling, CI/CD with Trivy scans and load checks | React, Node/Express, PostgreSQL, JWT, Docker |
+| **Fest Food Coupon System** | Digital food wallet that replaced paper coupons at a college fest | 1,000+ students, row-level locks in atomic transactions, single-use QR codes, live balances over WebSockets | Django REST, PostgreSQL, Next.js, Redis |
+| **Perm Portal** | Campus permission and gate verification platform | RBAC across 8 roles, barcode verification, two-step approvals, append-only audit logs, Docker CI/CD to AWS | Django REST, Next.js, PostgreSQL, Docker, AWS |
+| **Distributed Loan Risk Pipeline** | Containerized 9-service pipeline from data ingestion to a prediction API | Distributed processing end to end | Spark, HDFS, FastAPI, Docker |
+| **Financial News Signal Pipeline** | Predicts market direction from financial news | FinBERT + LSTM, **72% directional accuracy** vs a 50% baseline | Python, TensorFlow, FinBERT |
 
 ---
 
 ## 💼 Experience
 
-- **Software Development Intern, Global InfoCloud** (May–Jul 2026): built backend modules of a multi-tenant SaaS HRMS with tenant-scoped access control
-- **Data Analytics Intern, Avaada Electro** (Dec 2025–Jan 2026): consolidated 50,000+ production records and built 7 Power BI dashboards, cutting reporting time from hours to minutes
+**Software Development Intern, Global InfoCloud** · *May – Jul 2026*
+- Built a **multi-tenant SaaS HRMS** (CodeIgniter 4, MySQL) that provisions a separate database for each company
+- Engineered a **15-state recruitment workflow** from requisition to onboarding, enforced on the server
+- Enforced **RBAC across 5 roles** with company-scoped queries and transactional multi-table writes
+
+**Data Analytics Intern, Avaada Electro** · *Dec 2025 – Jan 2026*
+- Consolidated **50,000+ production records** from 5 inconsistent formats into one KPI model
+- Built **7 automated Power BI dashboards** for plant leadership
+- Cut daily reporting from **1–2 hours (3 people) to a few minutes**
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tech stack
 
-- **Languages:** Python, SQL, Java, C++, PHP, JavaScript, TypeScript
-- **Backend & Web:** Node/Express, Django REST, FastAPI, CodeIgniter 4, React, Next.js
-- **Data:** Spark, HDFS, Pandas, NumPy, TensorFlow, Power BI
-- **Databases:** PostgreSQL, MySQL, SQL Server
-- **Cloud & DevOps:** AWS, Docker, GitHub Actions, Git, Linux
+| Area | Tools |
+|---|---|
+| **Languages** | Python, SQL, Java, C++, JavaScript, TypeScript, PHP |
+| **Backend** | Django REST Framework, Flask, FastAPI, Node.js/Express, CodeIgniter 4 |
+| **Frontend** | React, Next.js |
+| **Data** | Spark, HDFS, Pandas, NumPy, TensorFlow, Power BI |
+| **Databases** | PostgreSQL, MySQL, SQL Server, Redis |
+| **DevOps** | Docker, GitHub Actions, AWS, Git, Linux |
 
 ---
 
-## 📫 Contact
+## 📫 Let's talk
 
-📧 raghavkedia2205@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE)
+I'm looking for internship and entry-level roles in **software, backend or data engineering**.
+📧 [raghavkedia2205@gmail.com](mailto:raghavkedia2205@gmail.com) · 💼 [LinkedIn](https://linkedin.com/in/raghav-kedia-)
